@@ -75,6 +75,7 @@ The foundations: projects whose quality, influence, and staying power made moder
 | [Visual Studio Code](https://github.com/microsoft/vscode) | A highly extensible editor with a vast ecosystem. |
 | [Deno](https://github.com/denoland/deno) | Secure, modern JavaScript/TypeScript runtime and tooling. |
 | [Bun](https://github.com/oven-sh/bun) | Fast all-in-one JavaScript runtime, bundler, and package manager. |
+| [BloodKit](https://github.com/z99wE/BloodKit) | Packages Blood code as WebAssembly npm modules with JS/TS bindings, ABI checks, and CI release validation (CLI + GitHub Action). |
 | [Rust](https://github.com/rust-lang/rust) | Memory-safe systems language with outstanding tooling. |
 | [Zed](https://github.com/zed-industries/zed) | High-performance, collaborative code editor. |
 | [Homebrew](https://github.com/Homebrew/brew) | The package manager that makes development setup painless on macOS and Linux. |
